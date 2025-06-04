@@ -4,7 +4,7 @@
   </tr>
   <tr>
     <td align="center">
-      <h1>IRON HAND SERVER</h1>
+      <p><b>IRON HAND SERVER</b></p>
     </td>
   </tr>
 </table>
